@@ -43,12 +43,6 @@ export default function Sincerely() {
     { name: 'Motion', role: 'Hardware-Accelerated UI' }
   ]
 
-  const metrics = [
-    { value: '95%+', label: 'Shared Codebase', subtext: 'Single codebase powering Android & Web' },
-    { value: '< 1.2s', label: 'Cold Unbox Hydration', subtext: 'Optimized chunking on mobile WebKit' },
-    { value: '0 Apps', label: 'Required for Recipients', subtext: 'Instant unboxing via URL / 4"×6" QR slip' },
-    { value: '100%', label: 'Private & Ad-Free', subtext: 'Zero ad trackers or third-party cookies' }
-  ]
 
   const architecturalDecisions = [
     {
@@ -221,25 +215,6 @@ export default function Sincerely() {
           </div>
         </div>
 
-        {/* Engineering Metrics / Telemetry */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
-          {metrics.map((metric, idx) => (
-            <div
-              key={idx}
-              className="bg-[#111219]/70 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-md"
-            >
-              <div className="text-2xl md:text-3xl font-mono font-bold text-white mb-1">
-                {metric.value}
-              </div>
-              <div className="text-xs font-mono text-indigo-300 font-semibold mb-1">
-                {metric.label}
-              </div>
-              <div className="text-[11px] text-gray-400 leading-tight">
-                {metric.subtext}
-              </div>
-            </div>
-          ))}
-        </div>
 
         {/* Tech Stack Bar */}
         <div className="bg-[#111219]/60 border border-white/10 rounded-2xl p-6 backdrop-blur-md">
