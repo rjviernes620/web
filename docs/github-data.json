@@ -9,33 +9,33 @@
   },
   "commits": [
     {
+      "repo": "Roel_Junior_Alejo_Viernes___CV",
+      "message": "feat: update CV content and structure, enhance profile section, and adjust formatting",
+      "date": "Dec 3",
+      "sha": "b966b78",
+      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/b966b78521c6040ede37aa94f80c05671583aca5"
+    },
+    {
+      "repo": "Roel_Junior_Alejo_Viernes___CV",
+      "message": "Add LaTeX CV document and auxiliary files",
+      "date": "Dec 3",
+      "sha": "85132e2",
+      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/85132e2f8b214dfbec04428977b745056cfbda27"
+    },
+    {
+      "repo": "Roel_Junior_Alejo_Viernes___CV",
+      "message": "Refactor CV structure: Update profile section, remove community initiatives, and enhance project descriptions. Add new transcript file.",
+      "date": "Dec 3",
+      "sha": "ee4539a",
+      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/ee4539abeb598218549a05083265d8741bea109a"
+    },
+    {
       "repo": "web",
       "message": "Refactor code structure for improved readability and maintainability",
       "date": "Dec 2",
       "sha": "229f995",
       "url": "https://github.com/rjviernes620/web/commit/229f9950050adbd28ced1f35e43763e925de5079"
-    },
-    {
-      "repo": "web",
-      "message": "Merge branch 'main' of https://github.com/rjviernes620/web",
-      "date": "Dec 2",
-      "sha": "dc77b40",
-      "url": "https://github.com/rjviernes620/web/commit/dc77b40662e4ea06f3de776da9818d508cec98bf"
-    },
-    {
-      "repo": "web",
-      "message": "fix: update professional description for clarity and impact",
-      "date": "Dec 2",
-      "sha": "ef09251",
-      "url": "https://github.com/rjviernes620/web/commit/ef09251154da9c44766480c0b4a34886c6687fd7"
-    },
-    {
-      "repo": "web",
-      "message": "Merge branch 'main' of https://github.com/rjviernes620/web",
-      "date": "Nov 24",
-      "sha": "349ccb9",
-      "url": "https://github.com/rjviernes620/web/commit/349ccb93702ed4b9c366fb9d86e9969159933f77"
     }
   ],
-  "updated_at": "2026-12-02T05:24:19.270Z"
+  "updated_at": "2026-12-03T05:45:30.942Z"
 }
