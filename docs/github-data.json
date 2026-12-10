@@ -1,7 +1,7 @@
 {
   "stats": {
     "followers": 6,
-    "public_repos": 21,
+    "public_repos": 22,
     "avatar_url": "https://avatars.githubusercontent.com/u/41326712?v=4",
     "html_url": "https://github.com/rjviernes620",
     "login": "rjviernes620",
@@ -9,33 +9,33 @@
   },
   "commits": [
     {
-      "repo": "web",
-      "message": "Refactor code structure for improved readability and maintainability",
+      "repo": "New-EE",
+      "message": "Enable Git LFS checkout in GitHub Pages workflow",
       "date": "Dec 10",
-      "sha": "f075bc1",
-      "url": "https://github.com/rjviernes620/web/commit/f075bc17ee31a772eba125c9eeb2fcb7cb5a003c"
+      "sha": "90285f1",
+      "url": "https://github.com/rjviernes620/New-EE/commit/90285f187f378ad9d0419f340c9354c967102cee"
     },
     {
-      "repo": "web",
-      "message": "New Changes to the CV (See CVRepo for details)",
+      "repo": "New-EE",
+      "message": "feat: refactor routing to support base path handling and update asset references",
       "date": "Dec 10",
-      "sha": "efe1669",
-      "url": "https://github.com/rjviernes620/web/commit/efe166974c3a670f6a0de4bd58878a912f434154"
+      "sha": "33ad9cd",
+      "url": "https://github.com/rjviernes620/New-EE/commit/33ad9cd4cbefb4618e807c6dbfc3f5ccbefbc218"
     },
     {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "teeny change for new workflow",
+      "repo": "New-EE",
+      "message": "first draft of website teehee",
       "date": "Dec 10",
-      "sha": "5e50b11",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/5e50b118e1c68729e1900d1bc3af7405c408b3db"
+      "sha": "59f6540",
+      "url": "https://github.com/rjviernes620/New-EE/commit/59f6540060035c64b200e25a7bd68d6527e6be08"
     },
     {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "workflow update",
+      "repo": "New-EE",
+      "message": "first commit",
       "date": "Dec 10",
-      "sha": "950b18a",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/950b18a900512b18177a9e58fdbfc411f9dd8eed"
+      "sha": "91b0e95",
+      "url": "https://github.com/rjviernes620/New-EE/commit/91b0e95660c189fc9771956c51dfb0d7d9b6a18c"
     }
   ],
-  "updated_at": "2026-12-10T04:44:52.731Z"
+  "updated_at": "2026-12-10T21:30:16.226Z"
 }
