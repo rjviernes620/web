@@ -9,33 +9,33 @@
   },
   "commits": [
     {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "Changed S to Master",
-      "date": "Dec 7",
-      "sha": "37c065a",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/37c065a7f0db15a2c2c77c2ef92fd392dcd0968b"
+      "repo": "web",
+      "message": "Refactor code structure for improved readability and maintainability",
+      "date": "Dec 10",
+      "sha": "f075bc1",
+      "url": "https://github.com/rjviernes620/web/commit/f075bc17ee31a772eba125c9eeb2fcb7cb5a003c"
+    },
+    {
+      "repo": "web",
+      "message": "New Changes to the CV (See CVRepo for details)",
+      "date": "Dec 10",
+      "sha": "efe1669",
+      "url": "https://github.com/rjviernes620/web/commit/efe166974c3a670f6a0de4bd58878a912f434154"
     },
     {
       "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "feat: update CV content by adding student mentoring to skills and adjusting log timestamps",
-      "date": "Dec 7",
-      "sha": "8c61fe5",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/8c61fe5dff825a0a8c7198073ba916300f104cb9"
+      "message": "teeny change for new workflow",
+      "date": "Dec 10",
+      "sha": "5e50b11",
+      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/5e50b118e1c68729e1900d1bc3af7405c408b3db"
     },
     {
       "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "feat: update CV content and structure, enhance profile section, and adjust formatting",
-      "date": "Dec 3",
-      "sha": "b966b78",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/b966b78521c6040ede37aa94f80c05671583aca5"
-    },
-    {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "Add LaTeX CV document and auxiliary files",
-      "date": "Dec 3",
-      "sha": "85132e2",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/85132e2f8b214dfbec04428977b745056cfbda27"
+      "message": "workflow update",
+      "date": "Dec 10",
+      "sha": "950b18a",
+      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/950b18a900512b18177a9e58fdbfc411f9dd8eed"
     }
   ],
-  "updated_at": "2026-12-09T13:49:15.218Z"
+  "updated_at": "2026-12-10T04:44:52.731Z"
 }
