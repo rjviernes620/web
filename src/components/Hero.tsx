@@ -1,14 +1,6 @@
-import { useState } from 'react'
-import { FileText, X, ExternalLink, Github, Linkedin, Instagram, Mail } from 'lucide-react'
+import { FileText, Github, Linkedin, Instagram, Mail } from 'lucide-react'
 
 export default function Hero() {
-  const [showModal, setShowModal] = useState(false)
-
-  const cvs = [
-    { title: 'Tech CV', path: '/assets/CV/Roel_CV_vT.pdf' },
-    { title: 'Social Media CV', path: '/assets/CV/Roel_CV_SM1.pdf' },
-    { title: 'General CV', path: '/assets/CV/Roel_CV_RT.pdf' }
-  ]
 
   return (
     <header className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-gradient-to-b from-indigo-950/10 via-[#0a0b10] to-[#0a0b10]" id="home_area">
@@ -53,13 +45,15 @@ export default function Hero() {
               <br /><br />
               Whether developing full-stack experiences, analyzing marketing data, or building UGC campaigns, I focus on crafting premium digital experiences. I am currently looking for roles in Software Development, Data Analytics, or Social Media Marketing, feel free to get in touch!
             </p>
-            <button
-              onClick={() => setShowModal(true)}
+            <a
+              href="/assets/CV/Roel_CV_Master.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 px-6 py-3 font-semibold rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white shadow-xl shadow-indigo-600/20 hover:shadow-indigo-500/30 transition-all transform hover:-translate-y-0.5 active:translate-y-0"
             >
               <FileText className="w-5 h-5" />
               See my CV Here
-            </button>
+            </a>
           </div>
 
           {/* Profile Picture */}
@@ -76,60 +70,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* CV Modal */}
-      {showModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-          {/* Backdrop */}
-          <div
-            onClick={() => setShowModal(false)}
-            className="absolute inset-0 bg-black/60 backdrop-blur-sm"
-          />
-
-          {/* Card */}
-          <div className="relative w-full max-w-md bg-[#111219] border border-white/10 rounded-2xl p-6 shadow-2xl z-10 transform scale-100 transition-transform">
-            <div className="flex items-center justify-between mb-4 border-b border-white/5 pb-3">
-              <h3 className="text-xl font-bold text-white flex items-center gap-2">
-                <FileText className="w-5 h-5 text-indigo-400" />
-                Select a CV Version
-              </h3>
-              <button
-                onClick={() => setShowModal(false)}
-                className="p-1 rounded-full text-gray-400 hover:text-white hover:bg-white/5 transition-colors"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-
-            <p className="text-sm text-gray-400 mb-6">
-              Choose the version of my CV that best fits the role you are looking to fill.
-            </p>
-
-            <div className="flex flex-col gap-3">
-              {cvs.map((cv) => (
-                <a
-                  key={cv.path}
-                  href={cv.path}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between px-5 py-3.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border border-white/5 hover:border-white/15 text-white font-medium transition-all group"
-                >
-                  <span>{cv.title}</span>
-                  <ExternalLink className="w-4 h-4 text-gray-400 group-hover:text-indigo-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-                </a>
-              ))}
-            </div>
-
-            <div className="mt-6 flex justify-end">
-              <button
-                onClick={() => setShowModal(false)}
-                className="px-5 py-2 text-sm font-medium text-gray-400 hover:text-white transition-colors"
-              >
-                Close
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </header>
   )
 }
