@@ -7,6 +7,7 @@ import CaseStudies from './components/CaseStudies'
 import Recommendations from './components/Recommendations'
 import Videos from './components/Videos'
 import Skills from './components/Skills'
+import Freelance from './components/Freelance'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 
@@ -26,6 +27,7 @@ export default function App() {
       <Recommendations />
       <Videos />
       <Skills />
+      <Freelance />
       <Contact />
 
       {/* Footer */}

@@ -8,6 +8,7 @@ import {
   MessageSquareQuote,
   Video,
   Wrench,
+  Rocket,
   Mail
 } from 'lucide-react'
 
@@ -23,6 +24,7 @@ export default function Navbar() {
     { label: './Recommendations', href: '#recommendations', icon: MessageSquareQuote },
     { label: './Videos', href: '#videos', icon: Video },
     { label: './Skill Toolkit', href: '#mini-references', icon: Wrench },
+    { label: './Freelance', href: '#freelance', icon: Rocket },
     { label: 'Contact', href: '#contact_info', icon: Mail },
   ]
 
@@ -52,8 +54,8 @@ export default function Navbar() {
 
   return (
     <>
-      {/* Name/Branding Badge - Top Left (Desktop Only) */}
-      <div className="fixed top-6 left-6 z-50 hidden md:flex items-center gap-2 bg-[#0a0b10]/40 hover:bg-[#0a0b10]/60 border border-white/15 hover:border-white/30 backdrop-blur-md rounded-full px-4 py-2.5 text-base font-bold tracking-tight text-white shadow-lg transition-all duration-300 select-none">
+      {/* Name/Branding Badge - Top Right (Desktop Only) */}
+      <div className="fixed top-6 right-6 z-50 hidden md:flex items-center gap-2 bg-[#0a0b10]/40 hover:bg-[#0a0b10]/60 border border-white/15 hover:border-white/30 backdrop-blur-md rounded-full px-4 py-2.5 text-base font-bold tracking-tight text-white shadow-lg transition-all duration-300 select-none">
         <span className="text-indigo-400 font-mono">rjviernes.tech</span>
         <span className="text-gray-600 font-mono">|</span>
         <span className="text-gray-300 font-sans tracking-wide">Roel-Junior Alejo Viernes</span>
@@ -112,7 +114,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className={`relative p-2 rounded-full flex items-center justify-center transition-all duration-300 ${isActive
+              className={`relative p-1.5 sm:p-2 rounded-full flex items-center justify-center transition-all duration-300 ${isActive
                 ? 'bg-indigo-600/20 text-indigo-400 border border-indigo-500/20'
                 : 'text-gray-400 hover:text-white'
                 }`}
