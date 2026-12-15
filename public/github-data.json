@@ -1,7 +1,7 @@
 {
   "stats": {
     "followers": 6,
-    "public_repos": 21,
+    "public_repos": 22,
     "avatar_url": "https://avatars.githubusercontent.com/u/41326712?v=4",
     "html_url": "https://github.com/rjviernes620",
     "login": "rjviernes620",
@@ -9,33 +9,33 @@
   },
   "commits": [
     {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "Changed S to Master",
-      "date": "Dec 7",
-      "sha": "37c065a",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/37c065a7f0db15a2c2c77c2ef92fd392dcd0968b"
+      "repo": "New-EE",
+      "message": "Enable Git LFS checkout in GitHub Pages workflow",
+      "date": "Dec 10",
+      "sha": "90285f1",
+      "url": "https://github.com/rjviernes620/New-EE/commit/90285f187f378ad9d0419f340c9354c967102cee"
     },
     {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "feat: update CV content by adding student mentoring to skills and adjusting log timestamps",
-      "date": "Dec 7",
-      "sha": "8c61fe5",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/8c61fe5dff825a0a8c7198073ba916300f104cb9"
+      "repo": "New-EE",
+      "message": "feat: refactor routing to support base path handling and update asset references",
+      "date": "Dec 10",
+      "sha": "33ad9cd",
+      "url": "https://github.com/rjviernes620/New-EE/commit/33ad9cd4cbefb4618e807c6dbfc3f5ccbefbc218"
     },
     {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "feat: update CV content and structure, enhance profile section, and adjust formatting",
-      "date": "Dec 3",
-      "sha": "b966b78",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/b966b78521c6040ede37aa94f80c05671583aca5"
+      "repo": "New-EE",
+      "message": "first draft of website teehee",
+      "date": "Dec 10",
+      "sha": "59f6540",
+      "url": "https://github.com/rjviernes620/New-EE/commit/59f6540060035c64b200e25a7bd68d6527e6be08"
     },
     {
-      "repo": "Roel_Junior_Alejo_Viernes___CV",
-      "message": "Add LaTeX CV document and auxiliary files",
-      "date": "Dec 3",
-      "sha": "85132e2",
-      "url": "https://github.com/rjviernes620/Roel_Junior_Alejo_Viernes___CV/commit/85132e2f8b214dfbec04428977b745056cfbda27"
+      "repo": "New-EE",
+      "message": "first commit",
+      "date": "Dec 10",
+      "sha": "91b0e95",
+      "url": "https://github.com/rjviernes620/New-EE/commit/91b0e95660c189fc9771956c51dfb0d7d9b6a18c"
     }
   ],
-  "updated_at": "2026-12-09T13:49:15.218Z"
+  "updated_at": "2026-12-14T16:28:08.149Z"
 }
