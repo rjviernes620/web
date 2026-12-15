@@ -9,6 +9,20 @@
   },
   "commits": [
     {
+      "repo": "web",
+      "message": "Merge branch 'main' of https://github.com/rjviernes620/web",
+      "date": "Dec 15",
+      "sha": "c26f13c",
+      "url": "https://github.com/rjviernes620/web/commit/c26f13cfde0f21daa43055e546cc906854e6a9d0"
+    },
+    {
+      "repo": "web",
+      "message": "feat: add Freelance component with service pillars, engagement models, and workflow steps",
+      "date": "Dec 15",
+      "sha": "ce38736",
+      "url": "https://github.com/rjviernes620/web/commit/ce38736c09500ae565edff4047de68c7ed5633f1"
+    },
+    {
       "repo": "New-EE",
       "message": "Enable Git LFS checkout in GitHub Pages workflow",
       "date": "Dec 10",
@@ -21,21 +35,7 @@
       "date": "Dec 10",
       "sha": "33ad9cd",
       "url": "https://github.com/rjviernes620/New-EE/commit/33ad9cd4cbefb4618e807c6dbfc3f5ccbefbc218"
-    },
-    {
-      "repo": "New-EE",
-      "message": "first draft of website teehee",
-      "date": "Dec 10",
-      "sha": "59f6540",
-      "url": "https://github.com/rjviernes620/New-EE/commit/59f6540060035c64b200e25a7bd68d6527e6be08"
-    },
-    {
-      "repo": "New-EE",
-      "message": "first commit",
-      "date": "Dec 10",
-      "sha": "91b0e95",
-      "url": "https://github.com/rjviernes620/New-EE/commit/91b0e95660c189fc9771956c51dfb0d7d9b6a18c"
     }
   ],
-  "updated_at": "2026-12-14T16:28:08.149Z"
+  "updated_at": "2026-12-15T13:30:52.604Z"
 }
