@@ -10,6 +10,20 @@
   "commits": [
     {
       "repo": "juicegels_v2",
+      "message": "Refactor code structure for improved readability and maintainability",
+      "date": "Dec 27",
+      "sha": "057f43c",
+      "url": "https://github.com/rjviernes620/juicegels_v2/commit/057f43c1525cecaaae0ea5a73108060f9510a02e"
+    },
+    {
+      "repo": "juicegels_v2",
+      "message": "fix(ui): update product description/notice text colors and fix card image alignment",
+      "date": "Dec 27",
+      "sha": "c13c4be",
+      "url": "https://github.com/rjviernes620/juicegels_v2/commit/c13c4bef9873fa573c4d7dac7da0e10f55de0ba5"
+    },
+    {
+      "repo": "juicegels_v2",
       "message": "feat(discord): integrate Discord status reporting and health checks",
       "date": "Dec 22",
       "sha": "5893d0e",
@@ -21,21 +35,7 @@
       "date": "Dec 15",
       "sha": "c26f13c",
       "url": "https://github.com/rjviernes620/web/commit/c26f13cfde0f21daa43055e546cc906854e6a9d0"
-    },
-    {
-      "repo": "web",
-      "message": "feat: add Freelance component with service pillars, engagement models, and workflow steps",
-      "date": "Dec 15",
-      "sha": "ce38736",
-      "url": "https://github.com/rjviernes620/web/commit/ce38736c09500ae565edff4047de68c7ed5633f1"
-    },
-    {
-      "repo": "New-EE",
-      "message": "Enable Git LFS checkout in GitHub Pages workflow",
-      "date": "Dec 10",
-      "sha": "90285f1",
-      "url": "https://github.com/rjviernes620/New-EE/commit/90285f187f378ad9d0419f340c9354c967102cee"
     }
   ],
-  "updated_at": "2026-12-27T01:04:12.474Z"
+  "updated_at": "2026-12-27T07:54:33.585Z"
 }
