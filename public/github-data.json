@@ -10,32 +10,32 @@
   "commits": [
     {
       "repo": "juicegels_v2",
-      "message": "Refactor code structure for improved readability and maintainability",
-      "date": "Dec 27",
-      "sha": "057f43c",
-      "url": "https://github.com/rjviernes620/juicegels_v2/commit/057f43c1525cecaaae0ea5a73108060f9510a02e"
+      "message": "Remove obsolete TikTok product files: tiktok_products_100.xlsx and tiktok_products_100_v2.xlsx",
+      "date": "Dec 29",
+      "sha": "a22dbdb",
+      "url": "https://github.com/rjviernes620/juicegels_v2/commit/a22dbdb04215faea398531fda16236ed9d3bd9cb"
     },
     {
       "repo": "juicegels_v2",
-      "message": "fix(ui): update product description/notice text colors and fix card image alignment",
-      "date": "Dec 27",
-      "sha": "c13c4be",
-      "url": "https://github.com/rjviernes620/juicegels_v2/commit/c13c4bef9873fa573c4d7dac7da0e10f55de0ba5"
+      "message": "feat(gcr): add Google Customer Reviews opt-in and fix Stripe confirmation parsing",
+      "date": "Dec 28",
+      "sha": "5a72c28",
+      "url": "https://github.com/rjviernes620/juicegels_v2/commit/5a72c28c17058643913866a96d20ef0bed167ed7"
     },
     {
       "repo": "juicegels_v2",
-      "message": "feat(discord): integrate Discord status reporting and health checks",
-      "date": "Dec 22",
-      "sha": "5893d0e",
-      "url": "https://github.com/rjviernes620/juicegels_v2/commit/5893d0ebf9c8b1ee9f25d896dd767108aa3ded0c"
+      "message": "fix(shipping): align Tracked 48 backend rate with storefront (£1.99)",
+      "date": "Dec 28",
+      "sha": "90c9776",
+      "url": "https://github.com/rjviernes620/juicegels_v2/commit/90c9776ee77aa4d65889a2d06cc2242375173ad9"
     },
     {
-      "repo": "web",
-      "message": "Merge branch 'main' of https://github.com/rjviernes620/web",
-      "date": "Dec 15",
-      "sha": "c26f13c",
-      "url": "https://github.com/rjviernes620/web/commit/c26f13cfde0f21daa43055e546cc906854e6a9d0"
+      "repo": "juicegels_v2",
+      "message": "fix(seo): resolve Google Search Console canonicals, crawlable nav, and dynamic sitemap",
+      "date": "Dec 27",
+      "sha": "9b755e4",
+      "url": "https://github.com/rjviernes620/juicegels_v2/commit/9b755e43ea86e37d8432f1fd55e5e88d4f443a64"
     }
   ],
-  "updated_at": "2026-12-28T20:25:14.469Z"
+  "updated_at": "2026-12-29T04:02:46.366Z"
 }
